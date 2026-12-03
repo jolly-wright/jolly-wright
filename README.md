@@ -163,7 +163,3 @@ I am interested in collaborating with people working on robotics, autonomous sys
   <a href="https://facebook.com/mdmahasinalmuhi">Facebook</a> •
   <a href="https://www.discord.com/users/811463263518064641">Discord</a>
 </p>
-
-<p align="center">
-  <i>Build. Test. Understand. Repeat.</i>
-</p>

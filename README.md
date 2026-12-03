@@ -1,17 +1,21 @@
 # Md. Mahasin Al Muhi
 
-\<h3 align="center">"Obsession always finds a path."\</h3>
+<h3 align="center">"Obsession always finds a path."</h3>
 
-\<p align="center">
-&#x20; \<strong>Robotics · Autonomous Systems · Aerospace · Embedded Engineering\</strong>
-\</p>
+<p align="center">
+  <strong>Robotics · Autonomous Systems · Aerospace · Embedded Engineering</strong>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://mahasin.pages.dev](https://mahasin.pages.dev)">Portfolio\</a> •
-&#x20; \<a href="[https://github.com/jolly-wright](https://github.com/jolly-wright)">GitHub\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/md-mahasin-al-muhi](https://www.linkedin.com/in/md-mahasin-al-muhi)">LinkedIn\</a> •
-&#x20; \<a href="[https://www.youtube.com/@RuneRadiance-2025](https://www.youtube.com/@RuneRadiance-2025)">YouTube\</a>
-\</p>
+<p align="center">
+  <a href="https://mahasin.pages.dev">Portfolio</a> •
+  <a href="https://github.com/jolly-wright">GitHub</a> •
+  <a href="https://www.linkedin.com/in/md-mahasin-al-muhi">LinkedIn</a> •
+  <a href="https://www.youtube.com/@RuneRadiance-2025">YouTube</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jolly-wright&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+</p>
 
 ---
 
@@ -152,6 +156,14 @@ I document my learning process, technical experiments, and project developments 
 
 I am interested in collaborating with people working on robotics, autonomous systems, aerospace engineering, embedded development, and STEM education.
 
-\<p align="center">   \<a href="mailto\:muhi.mahasin25\@gmail.com">Email\</a> •   \<a href="[https://www.linkedin.com/in/md-mahasin-al-muhi](https://www.linkedin.com/in/md-mahasin-al-muhi)">LinkedIn\</a> •   \<a href="[https://instagram.com/jolly.mahas1n](https://instagram.com/jolly.mahas1n)">Instagram\</a> •   \<a href="[https://facebook.com/mdmahasinalmuhi](https://facebook.com/mdmahasinalmuhi)">Facebook\</a> •   \<a href="[https://www.discord.com/users/811463263518064641](https://www.discord.com/users/811463263518064641)">Discord\</a> \</p>
+<p align="center">
+  <a href="mailto:muhi.mahasin25@gmail.com">Email</a> •
+  <a href="https://www.linkedin.com/in/md-mahasin-al-muhi">LinkedIn</a> •
+  <a href="https://instagram.com/jolly.mahas1n">Instagram</a> •
+  <a href="https://facebook.com/mdmahasinalmuhi">Facebook</a> •
+  <a href="https://www.discord.com/users/811463263518064641">Discord</a>
+</p>
 
-\<p align="center">   \<i>Build. Test. Understand. Repeat.\</i> \</p>
+<p align="center">
+  <i>Build. Test. Understand. Repeat.</i>
+</p>
